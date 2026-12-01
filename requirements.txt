@@ -1,5 +1,5 @@
 fastapi==0.162.*
 uvicorn[standard]==0.54.*
-httpx==0.28.*
+httpx==0.29.*
 pychromecast==14.1.1
 segno==1.6.*
