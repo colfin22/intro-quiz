@@ -19,6 +19,16 @@ screen), or **just as happily on a cast speaker** — no scoreboard, phones carr
 questions, the speaker carries the music. All local — your music, your network, no
 subscriptions.
 
+> ### ⚠️ Last.fm now needs a Pro subscription
+> Since **01-12-2026** a Last.fm API key only works if the account that owns it pays
+> for [Last.fm Pro](https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030).
+> Intro Quiz uses Last.fm to rank how well known each song is, so for now **you need a
+> Last.fm Pro account** to score new tracks. Tracks already scored keep working; new
+> ones get no difficulty tier and no clips until they can be scored (unless your own
+> plays or stars make them *easy*).
+> Support for other scoring sources (Libre.fm, ListenBrainz) that need no subscription
+> is planned — follow [#89](https://github.com/colfin22/intro-quiz/issues/89).
+
 > ### 🔒 Your library is read-only to this app
 > The quiz **never writes to your music files or your Navidrome library — ever.**
 > It connects with a dedicated **non-admin** Subsonic login, never sees your
@@ -178,8 +188,9 @@ and apply to every game after that.
 
 ## Run
 
-**You need:** a [Navidrome](https://www.navidrome.org/) server, Docker, a free
-[Last.fm API key](https://www.last.fm/api) — and **at least one audio output**:
+**You need:** a [Navidrome](https://www.navidrome.org/) server, Docker, a
+[Last.fm API key](https://www.last.fm/api) on a **Last.fm Pro** account (see the
+notice at the top) — and **at least one audio output**:
 a cast display / Android TV, **or** Home Assistant + Music Assistant for a
 speaker. With neither, the game is silent and unplayable — the clips have to
 play *somewhere*. (Running outside Docker? Python 3.12+ and ffmpeg required.)
